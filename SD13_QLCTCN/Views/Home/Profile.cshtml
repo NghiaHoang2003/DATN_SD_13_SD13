@@ -1,0 +1,28 @@
+﻿@model SD13_QLCTCN.Models.NguoiDung
+
+<h2>Thông tin cá nhân</h2>
+
+<form method="post" action="/NguoiDung/UpdateProfile">
+
+    <input type="hidden" name="NguoiDungID" value="@Model.NguoiDungID" />
+
+    <label>Họ tên</label>
+    <input name="HoTen" value="@Model.HoTen" class="form-control">
+
+    <label>Email</label>
+    <input name="Email" value="@Model.Email" class="form-control">
+
+    <label>Ngày sinh</label>
+    <input type="date" name="NgaySinh" value="@Model.NgaySinh?.ToString("yyyy-MM-dd")" class="form-control">
+
+    <label>Giới tính</label>
+    <select name="GioiTinh" class="form-control">
+        <option value="0" selected="@(Model.GioiTinh==0)">Nữ</option>
+        <option value="1" selected="@(Model.GioiTinh==1)">Nam</option>
+        <option value="2" selected="@(Model.GioiTinh==2)">Khác</option>
+    </select>
+
+    <button class="btn btn-primary mt-2">Cập nhật</button>
+</form>
+
+<a class="btn btn-danger mt-3" href="/NguoiDung/Logout">Đăng xuất</a>

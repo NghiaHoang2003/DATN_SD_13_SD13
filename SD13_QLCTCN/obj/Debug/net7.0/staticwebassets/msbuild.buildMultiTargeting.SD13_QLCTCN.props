@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\SD13_QLCTCN.props" />
+</Project>
